@@ -6,7 +6,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Volunteer Dashboard | Community Service</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com">
+
+    </script>
 </head>
 <body class="bg-gray-50 text-gray-900 font-sans">
 
@@ -62,7 +64,6 @@
                         </div>
                     </div>
                 </div>
-
                 <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm hover:shadow-md transition-shadow">
                     <div class="flex items-center justify-between">
                         <div class="space-y-1">
@@ -74,7 +75,6 @@
                         </div>
                     </div>
                 </div>
-
                 <div class="bg-white rounded-xl border border-gray-200 p-6 shadow-sm hover:shadow-md transition-shadow">
                     <div class="flex items-center justify-between">
                         <div class="space-y-1">
@@ -87,7 +87,6 @@
                     </div>
                 </div>
             </div>
-
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
                 <div class="bg-white border border-gray-200 rounded-2xl p-8 hover:shadow-lg transition-all group">
                     <div class="flex items-start justify-between mb-6">
@@ -122,6 +121,5 @@
             </div>
         </main>
     </div>
-
 </body>
 </html>

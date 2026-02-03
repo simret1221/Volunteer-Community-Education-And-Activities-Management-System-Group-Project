@@ -10,6 +10,7 @@ public class Announcement {
     private String location;
     private int postedBy;
 
+
     public Announcement() {
     }
 
